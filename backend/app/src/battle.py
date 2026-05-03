@@ -21,6 +21,12 @@ def battle_init(user_character_uuid, enemy_character_uuid, background_tasks):
 
     user_character  = get_character_by_uuid(user_character_uuid)
     enemy_character = get_character_by_uuid(enemy_character_uuid)
+    
+    
+    user_character.reset()
+    enemy_character.reset()
+    
+    
 
     log = []
 

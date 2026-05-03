@@ -91,18 +91,16 @@ export default class BattleScene extends BaseScene {
 
         
 
-        // HP / MP bar
+                // HP / MP bar
         const barW = frameW * 0.25;
+        const barRight = -offsetX - barW / 2;   // 原本 bar 的右邊緣
+        const enemyBarRight = offsetX - barW / 2;
 
-        this.userHpBar = this.add.rectangle(-offsetX, -frameH * 0.3, barW, 12, 0xff0000).setOrigin(0.5);
-        this.userMpBar = this.add.rectangle(-offsetX, -frameH * 0.2, barW, 12, 0x0088ff).setOrigin(0.5);
+        this.userHpBar = this.add.rectangle(barRight, -frameH * 0.3, barW, 12, 0xff0000).setOrigin(0, 0.5);
+        this.userMpBar = this.add.rectangle(barRight, -frameH * 0.2, barW, 12, 0x0088ff).setOrigin(0, 0.5);
 
-
-
-
-        this.enemyHpBar = this.add.rectangle(offsetX, -frameH * 0.3, barW, 12, 0xff0000).setOrigin(0.5);
-        this.enemyMpBar = this.add.rectangle(offsetX, -frameH * 0.2, barW, 12, 0x0088ff).setOrigin(0.5);
-
+        this.enemyHpBar = this.add.rectangle(enemyBarRight, -frameH * 0.3, barW, 12, 0xff0000).setOrigin(0, 0.5);
+        this.enemyMpBar = this.add.rectangle(enemyBarRight, -frameH * 0.2, barW, 12, 0x0088ff).setOrigin(0, 0.5);
     
 
 

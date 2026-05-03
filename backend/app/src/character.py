@@ -13,7 +13,7 @@ class Character:
         self.mp_recover_rate = 0
         self.attack_type = attack_type
         self.curse_list = curse_list
-        self.attack_damage = 1
+        self.attack_damage = 5
         self.uuid = uuid
 
     def take_damage(self, value):
@@ -33,6 +33,18 @@ class Character:
     def set_max_health(self, new_value):
         if new_value > 0:
             self.max_hp = new_value
+            
+            
+            
+    def reset(self):
+        self.hp = 100
+        self.mp = 100    
+        self.max_hp = 100
+        self.max_mp = 100
+        self.hp_recover_rate = 0
+        self.mp_recover_rate = 0
+        self.attack_damage = 5
+        
 
 
 
