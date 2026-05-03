@@ -1,0 +1,6 @@
+{
+    "id" : "1",
+    "name" : "strongbody", 
+    "description" : "Character get 25 max hp before battle begin", 
+    "icon_path" : ""
+}
